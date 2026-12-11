@@ -55,8 +55,8 @@ Insight2Strategy (I2S) was founded in 2025 by Joe Morrison. Work is organized ar
 - The B2B Marketing Reality Check Workbook: https://www.insight2strategy.com/workbook
 - The Startup Reality Check: https://www.insight2strategy.com/library/startup
 - The Startup Reality Check Workbook: https://www.insight2strategy.com/startup-workbook
-- The Product Reality Check: https://www.insight2strategy.com/library/prcbook
-- The Product Reality Check Workbook: https://www.insight2strategy.com/library/prcworkbook
+- The Product Startup Reality Check: https://www.insight2strategy.com/library/prcbook
+- The Product Startup Reality Check Workbook: https://www.insight2strategy.com/library/prcworkbook
 - The Lazy Engineer's Advantage: https://www.insight2strategy.com/library/lazy-engineer
 - Book library: https://www.insight2strategy.com/library
 
